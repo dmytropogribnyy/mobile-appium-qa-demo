@@ -1,6 +1,10 @@
 # Mobile Appium QA Demo
 
-Six Android UI tests for Sauce Labs My Demo App 2.3.0 cover the product catalog, details and color selection, adding and removing a backpack, required login fields, and cart quantity and totals.
+A lightweight Android UI test automation framework built with Appium, WebdriverIO, TypeScript and Mocha.
+
+The project includes six automated tests for Sauce Labs My Demo App 2.3.0, covering the product catalog, product details and color selection, shopping cart operations, quantity and price calculations, and required-field validation.
+
+All six tests passed individually and in repeated full-suite runs on an Android 15 emulator.
 
 ## Prerequisites
 
