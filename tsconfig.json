@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "NodeNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "types": ["node", "mocha", "@wdio/globals/types"]
+  },
+  "include": ["wdio.conf.ts", "tests/**/*.ts"]
+}

@@ -1,0 +1,56 @@
+# Dependencies and local Appium installations
+node_modules/
+.appium/
+appium-home/
+appium-server/
+appium-drivers/
+*.apk
+*.aab
+*.partial
+
+# Runtime evidence and generated output
+artifacts/
+logs/
+reports/
+allure-results/
+allure-report/
+coverage/
+dist/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp
+*hierarchy*.xml
+*page-source*.xml
+*.tsbuildinfo
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+local.properties
+*.local.*
+.npmrc
+credentials*
+secrets/
+*.pem
+*.key
+*.jks
+*.keystore
+*.pfx
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Local notes and private documents
+AGENTS.md
+docs/PROJECT_STATUS.md
+docs/ENVIRONMENT_SETUP.md
+*.pdf
+*.eml
+*.msg
+recruitment/
+correspondence/
+private/
